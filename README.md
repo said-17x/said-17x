@@ -1,6 +1,6 @@
 ### Mohamad Said Sazid
 
-I build websites and software for small businesses in Mozambique.
+I build websites and software for businesses.
 
 | Open source | |
 | :-- | :-- |
